@@ -2,7 +2,7 @@ const CONFIG = {
   instagram: "https://www.instagram.com/artlumi.studio/",
   tiktok: "",
   youtube: "",
-  whatsapp: "5541991019982",
+  whatsapp: "5541991395612",
   email: "contato@artlumi.com.br"
 };
 
